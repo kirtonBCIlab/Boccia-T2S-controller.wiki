@@ -1,5 +1,12 @@
+# Main
 - [Home][home]
 - [Developer instructions][developer-instructions]
+- [User instructions][user-instructions]
+
+# Developer 
+- [Developer instructions][developer-instructions]
+
+# User
 - [User instructions][user-instructions]
     - [Serial connection][serial-connection]
     - [Operator controls][operator-controls]
