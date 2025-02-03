@@ -1,6 +1,4 @@
-# Developer instructions 🧑🏽‍💻
-
- **Note:** *Before starting, ensure that all the appropriate softwares are installed, for a full guide visit [this link](https://docs.google.com/document/d/1QngzwomLLlz8kZnp9dIDmXErnTAykoAcfycUPx3WqAs/edit?usp=sharing*)
+**Note:** *Before starting, ensure that all the appropriate softwares are installed, for a full guide visit [this link](https://docs.google.com/document/d/1QngzwomLLlz8kZnp9dIDmXErnTAykoAcfycUPx3WqAs/edit?usp=sharing*)
 
 ## 1. **Environment Setup** 🔧
 
