@@ -1,5 +1,9 @@
 # Serial connection
-The first step in tbe Boccia T2S controller is to establish the serial connection to the physical ramp.
+The first step in the Boccia T2S controller is to establish the serial connection to the physical ramp.
+
+![image](https://github.com/user-attachments/assets/13e28d08-2572-4a20-8c25-bd3002f98918)
+
+Fig. 1. Serial section submenu.
 
 1. Ensure that the black box controller is connected via USB to the PC.
 2. Identify the COM port of the Boccia ramp:
