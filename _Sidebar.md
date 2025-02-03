@@ -1,4 +1,3 @@
-# Main
 - [Home][home]
 - [Developer instructions][developer-instructions]
 - [User instructions][user-instructions]
