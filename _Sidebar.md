@@ -1,5 +1,5 @@
 # Main
-- [Home][home]
+- [Home](https://github.com/kirtonBCIlab/Boccia-T2S-controller/wiki)
 - [Developer instructions][developer-instructions]
 - [User instructions][user-instructions]
 
