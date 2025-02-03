@@ -25,32 +25,22 @@
 | Fig. 1. Icon of the BCI Boccia application. |
 
 The BCI Boccia app consist of three panels (Fig. 2): 
-- Serial connection: Options to connect to the Boccia ramp controller and calibrate the physical ramp.
-- Operator controls: Controls for the operator to move the ramp in the desired position and change the ramp speed.
-- User controls: Controls for the user through the T2S application with buttons for the operator to mimic T2S activations.
+- [Serial connection][serial-connection]: Options to connect to the Boccia ramp controller and calibrate the physical ramp.
+- [Operator controls][operator-controls]: Controls for the operator to move the ramp in the desired position and change the ramp speed.
+- [User controls][user-controls]: Controls for the user through the T2S application with buttons for the operator to mimic T2S activations.
 
 | ![BCI Boccia app](https://github.com/user-attachments/assets/3c5023e4-aad9-4e1b-958a-da42f41637c8) |
 | :---:|
 | Fig. 2. Screenshot of the Boccia-T2S-controller app. |
 
-2. **Connect to the ramp with the 
+### **Wrapping up**
 
-
-## 3. **MOVING THE RAMP** ⚽
-
-1. **Connect the Ramp:** Click the **Connect** button on the top left of the GUI. You may need to select the appropriate COM port.
-2. **Calibrate:** Ensure the program window is selected (the header should be dark) and hit **Calibrate**.
-   - **Note:** *Calibration must be done every time the program is opened.*
-3. **Manual Control:** The therapist can use the manual key commands (W, A, S, D, R) to control the ramp.
-4. **Mental Command Control:**
-   - Ensure the mental commands are mapped to the respective functions on the T2S program:
-     - **1** for Elevation
-     - **2** for Rotation
-     - **3** for Drop
-5. **Enjoy:** Once everything is set up, have fun using the ramp! :)
-
-## 4. **WRAPPING UP** 😊
-
-1. **Disconnect the Ramp:** At the end of your session, be sure to disconnect the ramp.
+1. **Disconnect the Ramp:** At the end of your session, be sure to disconnect:
+    - The ramp cables from the black box controller
+    - The USB cable from the black box controller and the PC
+    - The black box controller from the power outlet
 2. **Close the Program:** Close the GUI popup window.
-3. **Power Off and Disconnect:** Power off the ramp and disconnect any connected wires.
+
+[serial-connection]: https://github.com/kirtonBCIlab/Boccia-T2S-controller/wiki/serial-connection
+[operator-controls]: https://github.com/kirtonBCIlab/Boccia-T2S-controller/wiki/operator-controls
+[user-controls]: https://github.com/kirtonBCIlab/Boccia-T2S-controller/wiki/user-controls
