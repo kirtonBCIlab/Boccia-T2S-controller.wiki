@@ -5,7 +5,11 @@ Note that this program requires the [Think2Switch Software](https://github.com/k
 
 ## Sections
 The instructions for the software are divided in: 
-- [Developer instructions](./Developer-instructions-🧑🏽‍💻.md) 
-- [User instructions](./User-instructions-🧑🏽‍🦼.md).
+- [Developer instructions][developer-instructions]
+- [User instructions][user-instructions]
 
 Have fun playing BCI-Boccia!
+
+
+[developer-instructions]: https://github.com/kirtonBCIlab/Boccia-T2S-controller/wiki/Developer-instructions-%F0%9F%A7%91%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB
+[user-instructions]: https://github.com/kirtonBCIlab/Boccia-T2S-controller/wiki/User-instructions-%F0%9F%A7%91%F0%9F%8F%BD%E2%80%8D%F0%9F%A6%BC
