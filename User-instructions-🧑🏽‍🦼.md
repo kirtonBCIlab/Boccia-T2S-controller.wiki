@@ -24,14 +24,14 @@
 
 Fig. 1. Icon of the BCI Boccia application. 
 
-The BCI Boccia app consist of three pannels (Fig. 2): 
+The BCI Boccia app consist of three panels (Fig. 2): 
 - Serial connection: Options to connect to the Boccia ramp controller and calibrate the physical ramp.
 - Operator controls: Controls for the operator to move the ramp in the desired position and change the ramp speed.
-- User controls: Controls for the user through the T2S application with buttons for the operator to mimick T2S activations.
+- User controls: Controls for the user through the T2S application with buttons for the operator to mimic T2S activations.
 
-![](./Screenshots/BCI%20Boccia%20app.png)
+![BCI Boccia app](https://github.com/user-attachments/assets/3c5023e4-aad9-4e1b-958a-da42f41637c8)
 
-Fig. 2. 
+Fig. 2. Screenshot of the Boccia-T2S-controller app. 
 
 2. **Connect to the ramp with the 
 
