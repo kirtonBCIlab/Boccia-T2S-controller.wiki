@@ -5,7 +5,7 @@ Note that this program requires the [Think2Switch Software](https://github.com/k
 
 ## Sections
 The instructions for the software are divided in: 
-- [developer instructions](./Developer-instructions-🧑🏽‍💻.md) 
-- [user instructions](./User-instructions-🧑🏽‍🦼.md).
+- [Developer instructions](./Developer-instructions-🧑🏽‍💻.md) 
+- [User instructions](./User-instructions-🧑🏽‍🦼.md).
 
 Have fun playing BCI-Boccia!
