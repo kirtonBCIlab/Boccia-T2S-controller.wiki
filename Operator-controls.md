@@ -1,4 +1,3 @@
-# Operator controls
 The operator controls allow the operator to control the Boccia ramp by using keyboard presses. 
 
 | ![image](https://github.com/user-attachments/assets/096beb1e-0e0c-4125-9817-9301b421d1d7) |
