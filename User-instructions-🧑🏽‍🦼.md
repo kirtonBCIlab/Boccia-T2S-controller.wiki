@@ -20,18 +20,18 @@
 ### BCI Boccia software
 1. **Open the Control Interface:** Run the `BCI Boccia.exe` file to launch the GUI (Fig. 1).
 
-![exe icon](https://github.com/user-attachments/assets/31eaf9a9-8210-44ad-a01b-287d7902a1dd)
-
-Fig. 1. Icon of the BCI Boccia application. 
+| ![exe icon](https://github.com/user-attachments/assets/31eaf9a9-8210-44ad-a01b-287d7902a1dd) |
+| :---: |
+| Fig. 1. Icon of the BCI Boccia application. |
 
 The BCI Boccia app consist of three panels (Fig. 2): 
 - Serial connection: Options to connect to the Boccia ramp controller and calibrate the physical ramp.
 - Operator controls: Controls for the operator to move the ramp in the desired position and change the ramp speed.
 - User controls: Controls for the user through the T2S application with buttons for the operator to mimic T2S activations.
 
-![BCI Boccia app](https://github.com/user-attachments/assets/3c5023e4-aad9-4e1b-958a-da42f41637c8)
-
-Fig. 2. Screenshot of the Boccia-T2S-controller app. 
+| ![BCI Boccia app](https://github.com/user-attachments/assets/3c5023e4-aad9-4e1b-958a-da42f41637c8) |
+| :---:|
+| Fig. 2. Screenshot of the Boccia-T2S-controller app. |
 
 2. **Connect to the ramp with the 
 
