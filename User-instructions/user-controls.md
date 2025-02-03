@@ -1,4 +1,3 @@
-# User controls
 The user controls allow the user to control the Boccia ramp by using commands from the T2S app
 
 | ![image](https://github.com/user-attachments/assets/1fa05cb8-2eb0-43e3-aa7a-caec90afcd35)|
