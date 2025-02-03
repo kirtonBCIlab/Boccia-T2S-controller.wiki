@@ -1,4 +1,3 @@
-# Serial connection
 The first step in the Boccia T2S controller is to establish the serial connection to the physical ramp.
 
 | ![image](https://github.com/user-attachments/assets/13e28d08-2572-4a20-8c25-bd3002f98918) |
