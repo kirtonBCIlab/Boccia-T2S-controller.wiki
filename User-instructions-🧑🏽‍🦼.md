@@ -9,6 +9,20 @@
 
 ## 2. **Software setup** 🖥️
 
+### To use with SurfacePro
+**Turn on keypad Numlock**: It must be turned on in order for the program to properly work.
+1. Open the **On-Screen Keyboard** app.
+2. Locate the numeric keypad on the left side of the keyboard. If you do not see the numeric keypad:
+     - Select **Options**.
+     - In the pop-up, check the **Turn on numeric keypad** checkbox.
+     - Select the "OK" button to apply the change and close the Options pop-up.
+     - Proceed to Step 3.
+3. Click the **NumLock** button in the numeric keypad to turn it on (Fig. 1). (Highlighted in blue = turned on).
+
+| ![image](https://github.com/user-attachments/assets/c6cb9b3b-2ed3-476f-b894-d6488740255c) |
+| :---: |
+| Fig. 1. Screenshot of the On-Screen Keyboard with Numlock enabled. |
+
 ### Think2Switch software
 1. **Set Up the Headset:
 ** Open the [T2S app](https://github.com/kirtonBCIlab/Think2Switch_Releases/releases) as **administrator** and follow the instructions on the T2S program.
@@ -18,20 +32,20 @@
      - **3:** Drop
 
 ### BCI Boccia software
-1. **Open the Control Interface:** Run the `BCI Boccia.exe` file to launch the GUI (Fig. 1).
+1. **Open the Control Interface:** Run the `BCI Boccia.exe` file to launch the GUI (Fig. 2).
 
 | ![exe icon](https://github.com/user-attachments/assets/31eaf9a9-8210-44ad-a01b-287d7902a1dd) |
 | :---: |
-| Fig. 1. Icon of the BCI Boccia application. |
+| Fig. 2. Icon of the BCI Boccia application. |
 
-The BCI Boccia app consist of three panels (Fig. 2). Detailed instructions for each menu can be found in the links below or the help menu sidebar: 
+The BCI Boccia app consist of three panels (Fig. 3). Detailed instructions for each menu can be found in the links below or the help menu sidebar: 
 - [Serial connection][serial-connection]: Options to connect to the Boccia ramp controller and calibrate the physical ramp.
 - [Operator controls][operator-controls]: Controls for the operator to move the ramp in the desired position and change the ramp speed.
 - [User controls][user-controls]: Controls for the user through the T2S application with buttons for the operator to mimic T2S activations.
 
 | ![BCI Boccia app](https://github.com/user-attachments/assets/3c5023e4-aad9-4e1b-958a-da42f41637c8) |
 | :---:|
-| Fig. 2. Screenshot of the Boccia-T2S-controller app. |
+| Fig. 3. Screenshot of the Boccia-T2S-controller app. |
 
 ### **Wrapping up**
 
